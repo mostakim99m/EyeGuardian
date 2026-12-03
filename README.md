@@ -18,6 +18,7 @@ A Windows app that reminds you to rest your eyes. It follows the 20-20-20 rule: 
 ## How to use
 
 1. Download **EyeGuardian-Setup-x.y.z.exe** from Releases and run it (no admin rights needed).
+   It runs on the .NET Framework 4.8 that is built into Windows 10/11, so there is nothing else to install.
    Windows SmartScreen may warn because the app is not code-signed: **More info › Run anyway**.
 2. EyeGuardian starts counting right away. Change the times, strict mode and sounds under **Settings** and press **Save Settings**.
 3. Tick **Run at Windows startup** so it is always running. Close the window and it keeps working from the tray.
@@ -28,9 +29,9 @@ A Windows app that reminds you to rest your eyes. It follows the 20-20-20 rule: 
 
 - **On GitHub:** Actions › **Build Windows** › **Run workflow**. The Setup .exe and portable zip appear under the run's Artifacts and, with *Publish a Release* ticked, as a Release. Pushing a tag like `v1.2.1` does the same.
   The version comes from `<Version>` in `EyeGuardian/EyeGuardian.csproj`.
-- **On your PC:** install the .NET 8 SDK (`winget install Microsoft.DotNet.SDK.8`) and double-click `build.bat`. It runs the core tests and builds `dist\EyeGuardian\EyeGuardian.exe` (`build.bat selfcontained` for an exe that runs without .NET installed).
+- **On your PC:** install the .NET SDK (`winget install Microsoft.DotNet.SDK.8`) and double-click `build.bat`. It runs the core tests and builds `dist\EyeGuardian\EyeGuardian.exe`.
 
-Built with C# / .NET 8 (WinForms). The sounds are generated in code, no sound files needed.
+Built with C# / .NET Framework 4.8 (WinForms). The sounds are generated in code, no sound files needed.
 
 ## Privacy
 

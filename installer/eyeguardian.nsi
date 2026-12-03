@@ -5,7 +5,7 @@ SetCompressor /SOLID lzma
 
 !define APP      "EyeGuardian"
 !ifndef VERSION
-  !define VERSION "1.2.0"  ; the GitHub workflow passes /DVERSION=x.y.z
+  !define VERSION "1.2.1"  ; the GitHub workflow passes /DVERSION=x.y.z
 !endif
 !define EXE      "EyeGuardian.exe"
 !define SRC      "..\dist\app"
