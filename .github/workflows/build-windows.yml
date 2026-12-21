@@ -145,11 +145,13 @@ jobs:
           name: EyeGuardian ${{ steps.ver.outputs.version }}
           overwrite_files: true
           body: |
-            **EyeGuardian-Setup-${{ steps.ver.outputs.version }}.exe** - installer (no admin rights needed).
-            **EyeGuardian-Portable-${{ steps.ver.outputs.version }}.zip** - unzip anywhere and run `EyeGuardian\EyeGuardian.exe`.
+            An eye-break reminder for Windows that follows the 20-20-20 rule.
 
-            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in - nothing else to install.
-            Windows SmartScreen may warn because the app is not code-signed: *More info > Run anyway*.
+            - **EyeGuardian-Setup-${{ steps.ver.outputs.version }}.exe** — installer (no admin rights needed).
+            - **EyeGuardian-Portable-${{ steps.ver.outputs.version }}.zip** — unzip anywhere and run `EyeGuardian\EyeGuardian.exe`.
+
+            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in — nothing else to install.
+            Windows SmartScreen may warn because the app is not code-signed: *More info › Run anyway*.
           files: |
             dist/EyeGuardian-Setup-*.exe
             dist/EyeGuardian-Portable-*.zip
