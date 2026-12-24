@@ -74,7 +74,7 @@ namespace EyeGuardian
 
     sealed class MainForm : DarkForm
     {
-        public const string Version = "1.2.0";
+        public const string Version = "1.3";
         const string StartupName = "EyeGuardian";
 
         EyeConfig cfg;
