@@ -262,7 +262,7 @@ namespace EyeGuardian
             trayPause = trayMenu.Add("Pause", "pause", P.Orange, TogglePause);
             trayMenu.Separator();
             trayMenu.Add("About", "info", P.Accent, () => DarkMessage.Show(Visible ? this : null, P, "About EyeGuardian",
-                $"EyeGuardian {Version}\nNative Windows build\n\nDeveloped by Md Mostakim Alam", AppIcons.Eye(96)));
+                $"EyeGuardian {Version}\nNative Windows build\n\nDeveloped by Mostakim Alam", AppIcons.Eye(96)));
             trayQuit = trayMenu.Add("Quit EyeGuardian", "close", P.Red, Quit);
             return trayMenu.Strip;
         }
